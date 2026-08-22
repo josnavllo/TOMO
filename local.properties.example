@@ -1,0 +1,17 @@
+## Plantilla de local.properties — Copia este archivo a local.properties y rellena tus claves.
+## ⚠️ local.properties NUNCA debe subirse a GitHub.
+
+# Ruta del SDK de Android (Android Studio la rellena automáticamente)
+sdk.dir=C\:\\Users\\TU_USUARIO\\AppData\\Local\\Android\\Sdk
+
+# -----------------------------------------------
+# CLAVES SECRETAS — Rellena con tus propios valores
+# -----------------------------------------------
+
+# Google Books API Key
+# Obtenla en: https://console.cloud.google.com/ → APIs → Google Books API → Credenciales
+GOOGLE_BOOKS_API_KEY=TU_GOOGLE_BOOKS_API_KEY
+
+# Google Sign-In Web Client ID
+# Obtenlo en: Firebase Console → Authentication → Método de acceso → Google → ID de cliente web
+GOOGLE_WEB_CLIENT_ID=TU_GOOGLE_WEB_CLIENT_ID.apps.googleusercontent.com
